@@ -1,7 +1,7 @@
 | Class | Description |
 | --- | --- |
 | [EconomyAPI](http://milkbowl.github.io/VaultAPI/) | ``Same methods as in the VaultAPI (Not require implementing Vault & hooking Vault Economy manually)`` |
-| EnchantmentAPI | `Helper with converting mincraft names of enchantments to bukkit enchantments` |
+| [EnchantmentAPI](https://github.com/TheDevTec/TheAPI/wiki/EnchantmentAPI) | `Convertor of mojang enchant names to bukkit enchants` |
 | NameTagAPI | `Editor of nametag above player (Prefix, suffix, color and sorting in tab via teamName` |
 | MemoryAPI | `Utility to get real time usage of memory` |
 | ResourcePackAPI | `Set to player resource pack manually with responde (callable)` **1.8+** ONLY |
