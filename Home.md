@@ -3,6 +3,8 @@
 | --- | --- | --- |
 | MemoryAPI | `Get up-to-date information on the use of Java by the program` |
 | Config | `Our own Configuration API` |
+| LibraryLoader | `Load or download specific library jar in runtime` |
+| OfflineCache | `Helper for caching of offline player uuids & names` |
 | PlaceholderAPI | `Our own built-in placeholder api - this is not PAPI intergration!` |
 | PlaceholderExpansion | `Placeholder expansion module` |
 | Scheduler | `Asynchronous tasks scheduler` |
