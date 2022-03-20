@@ -60,7 +60,7 @@ for(String uuid : rawData.getKeys())
 
 Query query = offlineCache.lookupQuery("StraikerinaCZ");
 if(query==null) {
-  //StraikerinaCZ not exists!
+  //StraikerinaCZ doesn't exist!
   return;
 }
 String name = query.getName();
