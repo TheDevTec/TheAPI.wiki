@@ -25,6 +25,7 @@ boolean isRegistered();
 
 ## Applying placeholder expansion on text
 @playerUuid is nullable
+
 @return value is nullable
 ```java
 String apply(String text, UUID playerUuid);
