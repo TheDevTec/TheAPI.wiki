@@ -1,7 +1,7 @@
 ## Shared section
 | Class | Description | Wiki |
 | --- | --- | --- |
-| MemoryAPI | `Get up-to-date information on the use of Java by the program` |
+| MemoryAPI | `Get up-to-date information on the use of Java by the program` | [MemoryAPI](https://github.com/TheDevTec/TheAPI/wiki/MemoryAPI) |
 | Config | `Our own Configuration API` |
 | LibraryLoader | `Load or download specific library jar in runtime` |
 | OfflineCache | `Helper for caching of offline player uuids & names` |
