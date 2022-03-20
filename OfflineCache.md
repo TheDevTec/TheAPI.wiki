@@ -9,13 +9,14 @@ OfflineCache offlineCache = ...
 Config rawData = ...
 for(String uuid : rawData.getKeys())
   try {
-    cache.setLookup(UUID.fromString(uuid), rawData.getString(uuid));
+    offlineCache .setLookup(UUID.fromString(uuid), rawData.getString(uuid));
   }catch(Exception err) {}
 ```
 
 ## Saving to the Config
 ```java
-Config rawData = saveToConfig();
+OfflineCache offlineCache = ...
+Config rawData = offlineCache .saveToConfig();
 ```
 
 ## Lookup for player's query by player's name
@@ -54,7 +55,7 @@ OfflineCache offlineCache = new OfflineCache(Bukkit.getOnlineMode());
 Config rawData = new Config("plugins/TheAPI/Cache.dat");
 for(String uuid : rawData.getKeys())
   try {
-    cache.setLookup(UUID.fromString(uuid), rawData.getString(uuid));
+    offlineCache .setLookup(UUID.fromString(uuid), rawData.getString(uuid));
   }catch(Exception err) {}
 
 Query query = offlineCache.lookupQuery("StraikerinaCZ");
