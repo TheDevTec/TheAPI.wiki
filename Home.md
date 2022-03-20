@@ -3,7 +3,7 @@
 | --- | --- | --- |
 | MemoryAPI | `Get up-to-date information on the use of Java by the program` | [MemoryAPI](https://github.com/TheDevTec/TheAPI/wiki/MemoryAPI) |
 | Config | `Our own Configuration API` | [Config](https://github.com/TheDevTec/TheAPI/wiki/Config) |
-| LibraryLoader | `Load or download specific library jar in runtime` |
+| LibraryLoader | `Load or download specific library jar in runtime` | [LibraryLoader](https://github.com/TheDevTec/TheAPI/wiki/LibraryLoader) |
 | OfflineCache | `Helper for caching of offline player uuids & names` |
 | PlaceholderAPI | `Our own built-in placeholder api - this is not PAPI intergration!` |
 | PlaceholderExpansion | `Placeholder expansion module` |
