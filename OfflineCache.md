@@ -22,20 +22,46 @@ Config rawData = saveToConfig();
 ```java
 OfflineCache offlineCache = ...
 Query query = offlineCache.lookupQuery(playerName);
-String name = query.getName();
-UUID uuid = query.getUUID();
 ```
 
 ## Lookup for player's query by player's uuid
 ```java
 OfflineCache offlineCache = ...
 Query query = offlineCache.lookupQuery(playerUuid);
-String name = query.getName();
-UUID uuid = query.getUUID();
+```
+
+## Lookup for player's uuid by player's name (Mojang - Require internet connection)
+```java
+OfflineCache offlineCache = ...
+UUID uuid = offlineCache.lookupIdFromMojang(playerName);
+```
+
+## Lookup for player's corrent name by player's name (Mojang - Require internet connection)
+```java
+OfflineCache offlineCache = ...
+String nickname = offlineCache.lookupNameFromMojang(playerName);
 ```
 
 ## Saving UUID & Player name to the OfflineCache (Probably PlayerLoginEvent)
 ```java
 OfflineCache offlineCache = ...
 offlineCache.setLookup(playerUuid, playerName);
+```
+
+# Examples
+```java
+OfflineCache offlineCache = new OfflineCache(Bukkit.getOnlineMode());
+Config rawData = new Config("plugins/TheAPI/Cache.dat");
+for(String uuid : rawData.getKeys())
+  try {
+    cache.setLookup(UUID.fromString(uuid), rawData.getString(uuid));
+  }catch(Exception err) {}
+
+Query query = offlineCache.lookupQuery("StraikerinaCZ");
+if(query==null) {
+  //StraikerinaCZ not exists!
+  return;
+}
+String name = query.getName();
+UUID uuid = query.getUUID();
 ```
