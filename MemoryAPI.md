@@ -21,3 +21,13 @@ double getRawUsedMemory(boolean inPercentage)
 ```java
 double getMaxMemory()
 ```
+
+# Examples
+
+```java
+double maximum = MemoryAPI.getMaxMemory();
+double used = MemoryAPI.getUsedMemory(false);
+double free = MemoryAPI.getFreeMemory(false);
+
+String text = used + "/" + free + "MB ("+maximum+"MB)";
+```
