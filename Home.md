@@ -60,4 +60,3 @@
 | PacketHandler | `Handler for packet listeners` |
 | PacketListener | `Modify or block the sending/receiving of packets` |
 | PacketManager | `Manager of registered packet listeners` |
-| PacketManager | `Manager of registered packet listeners` |
