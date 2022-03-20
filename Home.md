@@ -5,8 +5,8 @@
 | Config | `Our own Configuration API` | [Config](https://github.com/TheDevTec/TheAPI/wiki/Config) |
 | LibraryLoader | `Load or download specific library jar in runtime` | [LibraryLoader](https://github.com/TheDevTec/TheAPI/wiki/LibraryLoader) |
 | OfflineCache | `Helper for caching of offline player uuids & names` | [OfflineCache](https://github.com/TheDevTec/TheAPI/wiki/OfflineCache) |
-| PlaceholderAPI | `Our own built-in placeholder api - this is not PAPI integration!` |
-| PlaceholderExpansion | `Placeholder expansion module` |
+| PlaceholderAPI | `Our own built-in placeholder api - this is not PAPI integration!` | [PlaceholderAPI](https://github.com/TheDevTec/TheAPI/wiki/PlaceholderAPI) |
+| PlaceholderExpansion | `Placeholder expansion module` | [PlaceholderExpansion](https://github.com/TheDevTec/TheAPI/wiki/PlaceholderExpansion) |
 | Scheduler | `Asynchronous tasks scheduler` |
 | Tasker | `Similiar to BukkitRunnable but async` |
 | SocketClient | `Socket connection holder between SocketServers` |
