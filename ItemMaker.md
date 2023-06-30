@@ -32,8 +32,9 @@ path:
 
   # If type is PLAYER_HEAD, you can specify more options here...
   head:
-    # You can use this types: PLAYER, VALUES, URL
+    # You can use this types: PLAYER, VALUES, URL, HDB (HeadDatabase plugin)
     type: ""
+    # If you want to use HDB plugin, put here head ID
     owner: ""
   
   # If type is POTION, you can specify more options here...
@@ -84,7 +85,17 @@ path:
   type: "PLAYER_HEAD"
   displayName: "Custom head"
   head:
-    # You can use this types: PLAYER, VALUES, URL
+    # You can use this types: PLAYER, VALUES, URL, HDB
     type: "VALUES"
     owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjcwNWZkOTRhMGM0MzE5MjdmYjRlNjM5YjBmY2ZiNDk3MTdlNDEyMjg1YTAyYjQzOWUwMTEyZGEyMmIyZTJlYyJ9fX0="
+```
+_Head example using HeadDatabase plugin_
+```yml
+path:
+  type: "PLAYER_HEAD"
+  displayName: "HDB head"
+  head:
+    # You can use this types: PLAYER, VALUES, URL, HDB
+    type: "HDB"
+    owner: "63134"
 ```
